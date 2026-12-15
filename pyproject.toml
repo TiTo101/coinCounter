@@ -1,0 +1,36 @@
+[tool.poetry]
+name = "coin-counter"
+version = "0.1.0"
+description = "Euro coin recognition and counting using YOLOv8 transfer learning"
+authors = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.13"
+ultralytics = "^8.3"
+torch = "^2.2"
+torchvision = "^0.17"
+opencv-python = "^4.9"
+albumentations = "^1.4"
+roboflow = "^1.1"
+matplotlib = "^3.8"
+pillow = "^10.3"
+numpy = "^1.26"
+pyyaml = "^6.0"
+tqdm = "^4.66"
+ipykernel = "^6.29"
+polars = ">=1.42,<2"
+
+[tool.poetry.group.dev.dependencies]
+jupyter = "^1.0"
+
+# coremltools only needed for iOS export (macOS only)
+[tool.poetry.group.export]
+optional = true
+
+[tool.poetry.group.export.dependencies]
+coremltools = "^8.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

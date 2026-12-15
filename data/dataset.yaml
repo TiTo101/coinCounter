@@ -1,0 +1,14 @@
+names:
+- 1c
+- 2c
+- 5c
+- 10c
+- 20c
+- 50c
+- 1e
+- 2e
+nc: 8
+path: /Users/tolkmitt/Desktop/Weiterbildung/coinCounter/data/labeled
+test: test/images
+train: train/images
+val: valid/images

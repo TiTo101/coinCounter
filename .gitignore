@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Data (large files — track with DVC or Git LFS if needed)
+data/raw/
+data/augmented/
+data/labeled/
+
+# Own raw photos (labelled in Roboflow, contain location metadata)
+images/
+
+# Training outputs
+runs/
+
+# Base models (downloaded automatically by Ultralytics)
+*.pt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Claude Code (local settings, in any subfolder)
+.claude/
+CLAUDE.md
+
+# Secrets
+.env
+*.key
